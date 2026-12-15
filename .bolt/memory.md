@@ -21,11 +21,11 @@
 
 - Assignment-driven architecture: exactly 7 separate reusable JSX components, each in its own file under a components folder.
 - JavaScript JSX only — TypeScript/TSX removed, ESLint config simplified accordingly.
-- Styling via external CSS files (one stylesheet per component plus a shared global stylesheet); Tailwind was removed to meet the "not Tailwind-only" requirement — see `.bolt/prompt` for standing global instructions.
-- Contact email everywhere is pallabiprasad80@gmail.com; Send Email button opens a message to it; no placeholder email remains.
+- Styling via external CSS files (one per component plus shared global stylesheet); Tailwind removed to meet the "not Tailwind-only" requirement — see `.bolt/prompt` for standing global instructions.
+- Contact email everywhere is pallabiprasad80@gmail.com; Send Email button opens Gmail web compose (`mail.google.com/mail/?view=cm`) in a new tab with "Portfolio Enquiry" subject — chosen over `mailto:` so it opens Gmail instead of the default mail app; raw address still displayed for non-Gmail users.
 - Page title: "Pallabi Prasad | Portfolio".
-- README.md at project root covers project overview, technologies, component list, design notes, and run instructions.
-- Build and lint verified passing; all navbar links confirmed to point to existing section anchors.
+- README.md at project root covers overview, technologies, component list, design notes, and run instructions.
+- Build and lint verified passing; all navbar links point to existing section anchors.
 - User directive: preserve existing content/design; make only changes needed to satisfy the assignment.
 
 ## Open questions & assumptions
@@ -34,3 +34,4 @@
 - Hero monogram "PP" may later be replaced with a photo or illustration.
 - Skills reflect coursework (HTML, CSS, JavaScript, React, Python, C, MySQL, R); may need updating.
 - No social links, projects section, or résumé download yet — possible future additions.
+- Gmail-only compose link may not suit all visitors; could switch to a form or mailto fallback if requested.

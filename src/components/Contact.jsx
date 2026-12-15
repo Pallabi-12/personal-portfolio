@@ -28,7 +28,9 @@ function Contact() {
 
         <div className="contact-button-wrap">
           <a
-            href="mailto:pallabiprasad80@gmail.com?subject=Portfolio%20Enquiry"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=pallabiprasad80@gmail.com&su=Portfolio%20Enquiry"
+            target="_blank"
+            rel="noopener noreferrer"
             className="contact-button"
             onClick={() => setSent(true)}
           >

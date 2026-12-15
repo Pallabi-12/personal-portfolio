@@ -1,7 +1,6 @@
 import { Send } from 'lucide-react';
 import './Hero.css';
 
-// Component 2: Home Section
 function Hero() {
   return (
     <section id="home" className="hero">
@@ -10,20 +9,25 @@ function Hero() {
 
       <div className="hero-grid">
         <div className="hero-content">
-          <p className="hero-intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+          <p className="hero-intro">
+            HELLO, WELCOME TO MY PORTFOLIO
+          </p>
 
           <h1 className="hero-name">
             I'm <span>Pallabi Prasad</span>
           </h1>
 
           <h2 className="hero-role">
-            BCA Student <span className="hero-role-divider">|</span> Aspiring Web
-            Developer
+            BCA Student
+            <span className="hero-role-divider"> | </span>
+            Aspiring Web Developer
           </h2>
 
           <p className="hero-description">
-            I am passionate about technology, programming and creating beautiful
-            digital experiences. Welcome to my personal portfolio website.
+            I am a passionate BCA student interested in web
+            development, programming and modern technologies.
+            I enjoy building creative digital experiences
+            and continuously improving my technical skills.
           </p>
 
           <div className="hero-actions">
@@ -31,6 +35,7 @@ function Hero() {
               Contact Me
               <Send size={16} />
             </a>
+
             <a href="#about" className="btn btn-outline">
               About Me
             </a>
@@ -38,10 +43,7 @@ function Hero() {
         </div>
 
         <div className="hero-monogram-wrap">
-          <div className="hero-monogram">
-            <div className="hero-monogram-inner" />
-            <span className="hero-monogram-text">PP</span>
-          </div>
+          <div className="hero-monogram">PP</div>
         </div>
       </div>
     </section>

@@ -43,8 +43,12 @@ function Hero() {
         </div>
 
         <div className="hero-monogram-wrap">
-          <div className="hero-monogram">PP</div>
-        </div>
+  <img
+    src="/src/components/IMG20230127170307_Original.jpeg"
+    alt="Pallabi Prasad"
+    className="profile-photo"
+  />
+</div>
       </div>
     </section>
   );

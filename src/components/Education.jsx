@@ -2,12 +2,12 @@ import { GraduationCap, BookOpen, School } from 'lucide-react';
 import './Education.css';
 
 const educationData = [
-  {
-    icon: GraduationCap,
-    degree: 'Bachelor of Computer Applications',
-    year: 'Currently Pursuing',
-    description: 'Undergraduate Degree',
-  },
+{
+  icon: GraduationCap,
+  degree: 'Bachelor of Computer Applications (BCA)',
+  year: 'Semester 7',
+  description: 'Student ID: 231001102459 | CGPA: 8.12',
+},
   {
     icon: BookOpen,
     degree: 'Class XII',

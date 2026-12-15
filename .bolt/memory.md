@@ -27,6 +27,8 @@
 - README.md at project root covers overview, technologies, component list, design notes, and run instructions.
 - Build and lint verified passing; all navbar links point to existing section anchors.
 - User directive: preserve existing content/design; make only changes needed to satisfy the assignment.
+- GitHub Pages deployment added: `.github/workflows/deploy.yml` (Node.js 20, npm ci, build, official Pages actions, triggers on push to `main`); Vite config sets `base: '/personal-portfolio/'` for the repo subpath — verified in built asset paths.
+- Project is not connected to a git repo in the workspace; commit/push to `Pallabi-12/personal-portfolio` must be done by the user. Repo Settings → Pages must be set to "GitHub Actions" source; live URL will be `https://pallabi-12.github.io/personal-portfolio/`.
 
 ## Open questions & assumptions
 
@@ -35,3 +37,4 @@
 - Skills reflect coursework (HTML, CSS, JavaScript, React, Python, C, MySQL, R); may need updating.
 - No social links, projects section, or résumé download yet — possible future additions.
 - Gmail-only compose link may not suit all visitors; could switch to a form or mailto fallback if requested.
+- Deployment untested until the user pushes and enables Pages; confirm the site renders correctly at the GitHub Pages URL afterward.

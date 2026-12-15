@@ -1,4 +1,4 @@
-import './Skills.css';
+ import './Skills.css';
 
 const skills = [
   'HTML',
@@ -7,15 +7,18 @@ const skills = [
   'React',
   'Python',
   'C Programming',
+  'Java',
   'MySQL',
   'R Programming',
+  'Git & GitHub',
+  'Responsive Web Design',
+  'Problem Solving'
 ];
 
-// Component 5: Skills
 function Skills() {
   return (
     <section id="skills" className="section">
-      <p className="small-heading">WHAT I AM LEARNING</p>
+      <p className="small-heading">MY TECHNICAL EXPERTISE</p>
       <h2>
         My <span>Skills</span>
       </h2>

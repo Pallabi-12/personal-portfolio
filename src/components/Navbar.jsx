@@ -10,7 +10,6 @@ const links = [
   { href: '#contact', label: 'Contact' },
 ];
 
-// Component 1: Navigation Bar
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -42,13 +41,12 @@ function Navbar() {
       </div>
 
       {menuOpen && (
-        <div className="navbar-mobile-menu">
+        <div className="navbar-mobile">
           {links.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="navbar-mobile-link"
             >
               {link.label}
             </a>

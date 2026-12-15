@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Send } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import './Contact.css';
 
 // Component 6: Contact
@@ -28,12 +28,11 @@ function Contact() {
 
         <div className="contact-button-wrap">
           <a
-            href="mailto:pallabiprasad80@gmail.com"
-            className="btn btn-primary"
+            href="mailto:pallabiprasad80@gmail.com?subject=Portfolio%20Enquiry"
+            className="contact-button"
             onClick={() => setSent(true)}
           >
             Send Email
-            <Send size={16} />
           </a>
         </div>
 

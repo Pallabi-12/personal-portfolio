@@ -1,5 +1,6 @@
 import { Send } from 'lucide-react';
 import './Hero.css';
+import profilePhoto from './IMG20230127170307_Original.jpeg';
 
 function Hero() {
   return (
@@ -42,9 +43,9 @@ function Hero() {
           </div>
         </div>
 
-        <div className="hero-monogram-wrap">
+  <div className="hero-monogram-wrap">
   <img
-    src="/src/components/IMG20230127170307_Original.jpeg"
+    src={profilePhoto}
     alt="Pallabi Prasad"
     className="profile-photo"
   />
